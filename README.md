@@ -8,6 +8,9 @@ crossing against the reduction the comment was written from.
 
 ## Method
 
+The comparison design (`selected`, `force_mmq` and `null_rebuild`) is by zhihz, from the original
+report in ggml-org/llama.cpp #28090 (31 Aug 2026). This package applies it to five more architectures.
+
 - llama.cpp `b96806d96` (`b96806d96061049a5b574269b049bf6241d63d46`, master on 1 Sep 2026).
 - Three binaries per card, all built from that commit:
   - `selected`: unmodified.
